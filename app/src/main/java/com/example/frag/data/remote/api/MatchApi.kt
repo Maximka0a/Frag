@@ -6,7 +6,7 @@ import retrofit2.http.Query
 
 interface MatchApi {
 
-    @GET("csgo/mathes/upcoming")
+    @GET("csgo/matches/upcoming")
     suspend fun getUpcomingMatches(
         @Query("per_page") perPage: Int = 30
     ): List<MatchDto>

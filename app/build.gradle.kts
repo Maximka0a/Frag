@@ -49,6 +49,7 @@ android {
 }
 
 dependencies {
+    implementation(libs.compose.material.icons.extended)
     // Core
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)
