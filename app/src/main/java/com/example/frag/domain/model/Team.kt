@@ -1,4 +1,4 @@
-package com.example.frag.domain
+package com.example.frag.domain.model
 
 data class Team(
     val id: Long,

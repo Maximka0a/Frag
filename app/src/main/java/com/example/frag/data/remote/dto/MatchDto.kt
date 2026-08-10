@@ -1,7 +1,7 @@
 package com.example.frag.data.remote.dto
 
-import com.example.frag.domain.Match
-import com.example.frag.domain.MatchStatus
+import com.example.frag.domain.model.Match
+import com.example.frag.domain.model.MatchStatus
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlin.time.Instant

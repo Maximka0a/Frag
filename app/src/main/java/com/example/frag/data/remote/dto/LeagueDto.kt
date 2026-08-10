@@ -1,6 +1,6 @@
 package com.example.frag.data.remote.dto
 
-import com.example.frag.domain.League
+import com.example.frag.domain.model.League
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
